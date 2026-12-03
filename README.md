@@ -1,5 +1,5 @@
 # 💫 About Me:
- Hi👋, I'm Maxim.<br>💻 Full Stack Developer | JavaScript Graduate | Continuous Learning & Upskilling at SoftUni<br>✈️ Student at the Technical University of Sofia, doing a bachelor's degree in Aeronautical engineering.
+ Hi👋, I'm Maxim.<br>💻 Full Stack Developer | Engineering | Continuous Learning & Upskilling at SoftUni<br>✈️ Student at the Technical University of Sofia, doing a bachelor's degree in Aeronautical engineering.
 
 
 
